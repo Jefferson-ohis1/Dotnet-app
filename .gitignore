@@ -1,4 +1,5 @@
-.gitignore
-bin
+out
+appsettings.Development.json
 obj
-Dockerfile
+bin
+IDE/system files
